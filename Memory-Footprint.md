@@ -1,0 +1,3 @@
+- 2x bitsets for N keys during consolidation
+- Bitset for N keys during sequential scan
+- In-memory index for all keys to facilitate random access
