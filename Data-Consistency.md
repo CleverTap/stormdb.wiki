@@ -11,3 +11,8 @@ To ensure that data is readable even in the face of all odds, StormDB implements
 ```
 sync marker kv pair | 128 kv pairs | checksum
 ```
+
+## WAL file
+```
+128 kv pairs | checksum | sync marker kv pair
+```
