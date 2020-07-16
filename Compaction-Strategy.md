@@ -1,4 +1,4 @@
-> Required reading: [Write Buffer](Write-Buffer) [Database Design](Database-Design)
+> Required reading: [Write Buffer](Write-Buffer) and [Database Design](Database-Design)
 
 ## Why compaction?
 StormDB appends all incoming new records to the end of WAL file. Since the WAL file may contain duplicated records for keys, StormDB needs to compact the database periodically to prevent data from over-growing and to have upper threshold of iterate performance(with other things kept constant)
