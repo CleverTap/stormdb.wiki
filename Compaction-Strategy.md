@@ -19,7 +19,7 @@ StormDB compacts the current snapshot of the DB. Hence, it first flushes in-memo
 ## Impact during compaction
 One important consideration while designing compaction strategy is to enable parallel read/write/iterate without affecting performance. 
 ### Writes
-StormDB achieves this by creating a new WAL file during compaction and thus make the old WAL file immutable. Thus writes are able to clock same performance as earlier. 
+StormDB achieves same performance by creating a new WAL file during compaction and thus make the old WAL file immutable. Thus writes are able to clock same performance as earlier. 
 ### Iterate
 While compaction is in progress, StormDB iterates through new WAL first. Then it iterates old WAL file and data file as usual. Overall, no significant impact on performance as the total size of data iterated is constant.
 ### Reads
