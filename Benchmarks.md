@@ -17,3 +17,10 @@ OpenJDK 64-Bit Server VM (build 25.252-b09, mixed mode)
 - JMH was used to produce these results
 
 # Results
+We ran a small benchmark for **100 million** **4 byte keys** with **28 byte values**, and the results are shown below:
+
+### Iteration
+<img src="https://raw.githubusercontent.com/CleverTap/stormdb/master/static/iteration_28_bytes_100m.svg"/>
+
+### Random
+<img src="https://raw.githubusercontent.com/CleverTap/stormdb/master/static/random_28_bytes_100m.svg"/>
